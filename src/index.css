@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Georgia", serif;
+}
+
+:root {
+  --bg-parchment: #FDFDFB;
+  --border-beige: #E5E2D9;
+  --accent-amber: #b45309;
+}
+
+body {
+  background-color: var(--bg-parchment);
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+.frosted-glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.video-container {
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
